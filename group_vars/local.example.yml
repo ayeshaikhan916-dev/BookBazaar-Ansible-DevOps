@@ -1,0 +1,11 @@
+---
+nginx_package: nginx
+nginx_service: nginx
+nginx_config_path: /etc/nginx/sites-available/bookbazaar
+nginx_enabled_path: /etc/nginx/sites-enabled/bookbazaar
+
+db_package: mariadb-server
+db_service: mariadb
+database_name: bookbazaar_db
+database_user: bookbazaar_user
+database_password: CHANGE_ME

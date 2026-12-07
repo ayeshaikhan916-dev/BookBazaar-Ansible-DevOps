@@ -1,0 +1,4 @@
+---
+timezone: Asia/Kolkata
+web_root: /var/www/bookbazaar
+server_name: localhost

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookBazaar | Online Bookstore</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: Arial, sans-serif; background: #f5f6fa; color: #263238; }
+        header { background: #172554; color: white; padding: 22px 8%; }
+        header h1 { font-size: 30px; }
+        header p { margin-top: 6px; color: #dbeafe; }
+        nav { background: #1e40af; padding: 13px 8%; }
+        nav a { color: white; text-decoration: none; margin-right: 25px; }
+        .hero { padding: 65px 8%; background: #dbeafe; }
+        .hero h2 { font-size: 36px; margin-bottom: 14px; }
+        .hero p { font-size: 18px; }
+        .books { padding: 40px 8%; }
+        .books h2 { margin-bottom: 22px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(190px,1fr)); gap: 20px; }
+        .book { background: white; padding: 24px; border-radius: 10px; box-shadow: 0 2px 8px #0001; }
+        .book h3 { margin: 12px 0; color: #1e40af; }
+        .price { font-weight: bold; color: #15803d; }
+        footer { background: #172554; color: white; text-align: center; padding: 20px; margin-top: 30px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>BookBazaar</h1>
+        <p>Your online destination for knowledge and imagination</p>
+    </header>
+    <nav>
+        <a href="/">Home</a>
+        <a href="#books">Books</a>
+        <a href="#about">About Us</a>
+    </nav>
+    <section class="hero">
+        <h2>Discover Your Next Favourite Book</h2>
+        <p>Explore a world of stories, technology, education and inspiration.</p>
+    </section>
+    <section class="books" id="books">
+        <h2>Featured Books</h2>
+        <div class="grid">
+            <div class="book"><h3>Python Programming</h3><p>Learn programming step by step.</p><br><p class="price">₹499</p></div>
+            <div class="book"><h3>Web Development</h3><p>Build modern websites and applications.</p><br><p class="price">₹599</p></div>
+            <div class="book"><h3>Artificial Intelligence</h3><p>Explore the future of intelligent systems.</p><br><p class="price">₹699</p></div>
+            <div class="book"><h3>Science & Technology</h3><p>Discover ideas that shape our world.</p><br><p class="price">₹399</p></div>
+        </div>
+    </section>
+    <footer id="about">
+        <p>© 2026 BookBazaar | Online Bookstore</p>
+        <p>Automated deployment using Ansible</p>
+    </footer>
+</body>
+</html>
